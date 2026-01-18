@@ -1,6 +1,13 @@
 # Wix Logo Extractor
 
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Status](https://img.shields.io/badge/status-educational-orange.svg)
+![GitHub](https://img.shields.io/github/stars/yusosadick/wix-logo-scraping?style=social)
+
 A GUI-based Python tool that automates downloading all your saved logo projects from Wix in all available resolutions and formats (SVG, PNG, etc.). This tool uses your session cookies to authenticate and access your logos, eliminating the tedious manual download process.
+
+> **Educational Project**: This repository is created for educational purposes to demonstrate web scraping techniques, cookie-based authentication, and GUI development with tkinter.
 
 ## Features
 
@@ -255,7 +262,9 @@ This is a personal project, but suggestions and improvements are welcome:
 
 ## License
 
-This project is provided as-is for personal use. Use responsibly and in accordance with Wix's Terms of Service.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+**Disclaimer**: This project is provided as-is for educational purposes. Use responsibly and in accordance with Wix's Terms of Service. Only download logos that you own.
 
 ## Support
 
@@ -266,6 +275,8 @@ For issues or questions:
 4. Ensure you're using Python 3.8+
 
 ## Changelog
+
+See [CHANGELOG.md](docs/CHANGELOG.md) for detailed version history.
 
 ### Version 1.0.0
 - Initial release
